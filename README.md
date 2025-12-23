@@ -1,5 +1,33 @@
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
+## GitHub Repository Setup
+
+To create a GitHub repository and push this code:
+
+### Option 1: Using the setup script (Recommended)
+
+1. Authenticate with GitHub CLI:
+   ```sh
+   ~/gh auth login
+   ```
+   (Or use `gh auth login` if GitHub CLI is installed system-wide)
+
+2. Run the setup script:
+   ```sh
+   ./setup-github.sh
+   ```
+
+### Option 2: Manual setup
+
+1. Go to [GitHub](https://github.com/new) and create a new repository named `ReactNativeApp`
+2. **Important**: Do not initialize with README, .gitignore, or license (they already exist)
+3. Run these commands:
+   ```sh
+   git remote add origin https://github.com/YOUR_USERNAME/ReactNativeApp.git
+   git branch -M main
+   git push -u origin main
+   ```
+
 # Getting Started
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
